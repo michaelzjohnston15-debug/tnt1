@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "everything_is_tnt",
+  "version": "${version}",
+  "name": "Everything Is TNT",
+  "description": "Every successfully mined block drops normally and is replaced by primed TNT.",
+  "authors": ["Mikecraft"],
+  "license": "MIT",
+  "environment": "*",
+  "mixins": [
+    "everything_is_tnt.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
